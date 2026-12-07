@@ -15,6 +15,10 @@ ignore = [
   # glib 0.18 (unsound VariantStrIter) comes only from Tauri's Linux GTK3 stack:
   # wry 0.57 (latest) pins gtk ^0.18 / webkit2gtk 2.0.2 (latest). Drop once wry moves on.
   { id = "RUSTSEC-2024-0429", reason = "no fix: glib 0.18 pinned by wry/webkit2gtk (Tauri Linux), API not used" },
+  # curve25519-dalek 4.1.3 (via spake2 0.4, latest stable): the buggy AVX-512 backend is
+  # only selected on nightly in 4.x; every build here is stable with no backend cfg or
+  # target-cpu=native. Drop once spake2 ships a stable release on curve25519-dalek >= 5.1.
+  { id = "RUSTSEC-2026-0620", reason = "AVX-512 backend nightly-only in dalek 4.x; built on stable only" },
 ]
 
 [licenses]
