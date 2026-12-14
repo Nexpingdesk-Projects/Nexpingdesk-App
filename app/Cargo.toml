@@ -33,7 +33,7 @@ tauri-plugin-notification = "2"
 tauri-plugin-single-instance = "2"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Registry", "Win32_System_Threading"] }
+windows = { version = "0.101", features = ["Win32_Foundation", "Win32_System_Registry", "Win32_System_Threading"] }
 
 [features]
 # Set by the release build: embeds the built UI instead of a dev server.

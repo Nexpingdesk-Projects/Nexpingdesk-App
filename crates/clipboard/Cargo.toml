@@ -18,7 +18,7 @@ objc2-foundation = { version = "0.3.2", features = ["NSArray", "NSData", "NSDict
 objc2-app-kit = { version = "0.3.2", default-features = false, features = ["std", "NSPasteboard", "NSPasteboardItem", "NSBitmapImageRep", "NSImageRep"] }
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
   "Win32_Foundation",
   "Win32_Graphics_Gdi",
   "Win32_System_DataExchange",
