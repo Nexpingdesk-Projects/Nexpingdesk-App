@@ -11,7 +11,7 @@
 # Makefile mounts it read-only.
 
 # Pinned by digest (Dependabot updates it); the tag says which image it is.
-FROM rust:1-trixie@sha256:a8a5f0a1e5fe7dfe1d352591e4a1c7dd2c08fd70475cae872cf3458ba0df0546
+FROM rust:1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2
 
 ARG NODE_MAJOR=24
 ARG DEBIAN_FRONTEND=noninteractive
