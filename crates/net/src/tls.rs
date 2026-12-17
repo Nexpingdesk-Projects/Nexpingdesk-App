@@ -13,6 +13,9 @@ use rustls::{DigitallySignedStruct, SignatureScheme};
 
 use crate::NetError;
 
+// shortcut: rustls deprecates ring only for lacking post-quantum key exchange; switch to
+// aws-lc-rs (also in quinn's and rcgen's features) once its C build works in every cross target.
+#[allow(deprecated)]
 fn provider() -> Arc<CryptoProvider> {
     Arc::new(rustls::crypto::ring::default_provider())
 }
